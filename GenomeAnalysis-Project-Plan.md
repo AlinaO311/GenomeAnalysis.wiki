@@ -95,3 +95,28 @@ Depending on the access to external server memory, there could be limitations fo
 of the software that are likely to take the most time and memory are Spades,BWA/Bowtie and HTseq.
 
 * What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?
+
+The time frame for this project is 7 weeks, the time frame for this analysis is as follows:
+
+All software analysis should be complete by week 5 to allow data analysis.
+
+### Data 
+* What types of data will be used? How much space is needed to store those data? 
+
+The Data comes from the NCBI Sequence Read Archive (SRA), a repository of next-generation sequencing data. To avoid exceeding space allocation, some of the read files were pre-trimmed or subsampled. The files are named according to their SRA accession, which can also be found in the paper. 
+
+* How will you organize your data? 
+
+Data is organized in 
+
+  * Tues(9Apr)
+     * BWA alignment
+     * SAMtools-coverage, base call & assembly errors
+  * Wed(10Apr)
+     * SPAdes assembly
+     * blastn of contigs
+     * annotate with Prokka
+  * Thurs(11Apr)
+     * generate tree with ParSNP
+     * visualize with MEGA
+     * ResFinder for identifying antibiotic resistant genes
