@@ -1,5 +1,3 @@
-Welcome to the GenomeAnalysis wiki!
-
 ## Project Plan
 
 ### Purpose
