@@ -1,4 +1,4 @@
-# Quality Assessment
+# RNA-seq Quality Assessment
 
 ## Untrimmed RNA-seq Paired End data quality for reverse strand
 <img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/preprocessing/ERR1797969_pass_2(1).png"  width="400" height="400">
@@ -15,4 +15,10 @@
 <img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/preprocessing/ERR1797969_2.paired_fastqc(2).png"  width="400" height="400">
 <img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/preprocessing/ERR1797969_2.paired_fastqc(2).png"  width="400" height="400">
 
-# 
+# Assembly Quality Assessment
+
+# Synteny 
+
+# Differential Expression
+
+# Gene Identification
