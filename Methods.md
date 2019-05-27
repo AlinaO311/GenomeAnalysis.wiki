@@ -28,3 +28,21 @@ Analysis tools used by Zhang et al.:
 * Synteny/Phylogeny analysis
   * MEGA
   * ParSNP
+
+
+Tools used here:
+  
+| Analysis  | Software  | Time  | 
+|---|---|---|
+| RNAseq Quality Check  |  FastQC |   |  
+| Trimming  | Trimmomatic  |   |  
+| Contig & Scaffold Assembly  |  Spades |   |   
+| Contig Assembly  |  Canu |   |  
+| Assembly quality check  | Quast  |   |
+| Read-assembly alignment   | BWA  |   |  
+| Alignment Correction  | Pilon  |   |  
+| Annotation of corrected assembly  | Prokka  |   |  
+| Orthlogy between assembly and close relative   | BLAST  |   |  
+| Synteny   | ACT/Artemis  |   |  
+| Differential read counts   | HTseq  |   | 
+| Differential Expression Analysis   | DESeq  |   |  
