@@ -4,7 +4,7 @@ Welcome to my GenomeAnalysis wiki!
 
 <img src="https://media.gettyimages.com/photos/of-grampositive-enterococcus-bacteria-picture-id1131213465?s=2048x2048" width="400" height="400">
 
-Enterococcus faecium is a commensal bacterium in the human gut, such that most live in the gastrointestinal tract and derive sustenance from the the body without doing any harm. However, some species commonly cause bloodstream infections in immunocompromised hospitalized patients. [![[1]](https://www.ncbi.nlm.nih.gov/pubmed/29162049)](https://www.ncbi.nlm.nih.gov/pubmed/29162049) 
+Enterococci are typically commensal bacterium in the human gut, such that most live in the gastrointestinal tract and derive sustenance from the the body without doing any harm. However, some species can cause infection, including Enterococcus faecium, which has been identified as a major cause of bloodstream infections in immunocompromised hospitalized patients. [![[1]](https://www.ncbi.nlm.nih.gov/pubmed/29162049)](https://www.ncbi.nlm.nih.gov/pubmed/29162049) 
 
 Antibiotic resistance from Gram-positive to Gram-negative infections is a growing concern in the medical and health community [![[2]](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001104)](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001104). _E. faecium_ is among those microorganisms that has recently acquired resistance to multiple antibiotics, including to common treatments such as the glycopeptide vancomycin [![[1]](https://www.ncbi.nlm.nih.gov/pubmed/29162049)](https://www.ncbi.nlm.nih.gov/pubmed/29162049). This research aims to characterize the genetic mechanisms of the growth and survival of the vancomycin-resistant _E. faecium_ bacterium in the bloodstream.
 
