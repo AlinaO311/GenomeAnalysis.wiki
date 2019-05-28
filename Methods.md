@@ -1,4 +1,7 @@
 ## Workflow
+
+<img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/preprocessing/Final_workflow%20-%20Page-1.png" width="600" height="600">
+
 * What type of analyses will be performed to answer these questions? And in which order? 
 
 Using the original Metadata, the analysis workflow will be similar to that defined by the researchers, however, there will be alternative tools used to keep the analysis in line with the concepts of the course. Steps will roughly follow this workflow:
@@ -31,17 +34,23 @@ Analysis tools used by Zhang et al.:
 
 Tools used here:
   
-| Analysis  | Software  | Time  | 
-|---|---|---|
-| RNAseq Quality Check  |  FastQC |   |  
-| Trimming  | Trimmomatic  |   |  
-| Contig & Scaffold Assembly  |  Spades |   |   
-| Contig Assembly  |  Canu |   |  
-| Assembly quality check  | Quast  |   |
-| Read-assembly alignment   | BWA  |   |  
-| Alignment Correction  | Pilon  |   |  
-| Annotation of corrected assembly  | Prokka  |   |  
-| Orthlogy between assembly and close relative   | BLAST  |   |  
-| Synteny   | ACT/Artemis  |   |  
-| Differential read counts   | HTseq  |   | 
-| Differential Expression Analysis   | DESeq  |   |  
+| Analysis  | Software  | Time  | Cores|
+|---|---|---|---|
+| RNAseq Quality Check  |  FastQC | 10 minutes | 1 |
+| Trimming  | Trimmomatic  | 2 hours  | 2 | 
+| Contig & Scaffold Assembly  |  Spades | 2 hours | 2  |
+| Contig Assembly  |  Canu | 2 hours | 3 hours |
+| Assembly quality check  | Quast  | 5 minutes | 2 |
+| Read-assembly alignment   | BWA  | 1 hour | 1 |
+| Alignment Correction  | Pilon  | 1 hour | 2 |
+| Annotation of corrected assembly  | Prokka  | 5 min | 1 |  
+| Orthlogy between assembly and close relative   | BLAST  | Variable | 2 |  
+| Synteny   | ACT/Artemis  | Variable | NA |
+| Differential read counts   | HTseq  |  2 hours | 2 | 
+| Differential Expression Analysis   | DESeq  | Variable | NA |
+
+## Hardware
+
+The tools used here were accessed through computer clusters through Uppsala University Rackham, the computations were performed on resources provided by SNIC through Uppsala Multidisciplinary Center for Advanced Computational Science.  
+
+Software was pre-installed on the cluster therefore there may resource heavy dependencies that could impact the choice of tools for individual re-analysis.
