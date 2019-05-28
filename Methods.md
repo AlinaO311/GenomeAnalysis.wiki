@@ -1,5 +1,12 @@
-## Data
+##  Data
 
+Genomic data comes from Illumina Paired End, PacBio , Nanopore sequencing.
+
+Transcriptome (RNA-seq)data comes from Illumina Paired End.
+
+
+
+## Workflow
 * What type of analyses will be performed to answer these questions? And in which order? 
 
 Using the original Metadata, the analysis workflow will be similar to that defined by the researchers, however, there will be alternative tools used to keep the analysis in line with the concepts of the course. Steps will roughly follow this workflow:
@@ -11,7 +18,7 @@ Using the original Metadata, the analysis workflow will be similar to that defin
 5. Synteny/Phylogeny analysis
 6. Expression analysis
 
-### Software
+## Software
 
 Analysis tools used by Zhang et al.:
 
