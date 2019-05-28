@@ -21,12 +21,14 @@ of the software that are likely to take the most time and memory are Spades,BWA/
 The time frame for this project is 7 weeks, the time frame for this analysis is as follows:
 
 All software analysis should be complete by week 5 to allow data analysis.
-
 ### Data 
+
 * What types of data will be used? How much space is needed to store those data? 
 
 The Data comes from the NCBI Sequence Read Archive (SRA), a repository of next-generation sequencing data. To avoid exceeding space allocation, some of the read files were pre-trimmed or subsampled. The files are named according to their SRA accession, which can also be found in the paper. 
 
 * How will you organize your data? 
 
-Data is organized in 
+Genomic data comes from Illumina Paired End, PacBio , Nanopore sequencing.
+
+Transcriptome (RNA-seq)data comes from Illumina Paired End
