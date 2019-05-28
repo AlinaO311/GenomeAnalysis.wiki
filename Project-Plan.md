@@ -1,5 +1,3 @@
-## Project Plan
-
 ### Purpose
 * What is the goal of this project? What question(s) is this research answering?
 
