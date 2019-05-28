@@ -17,6 +17,8 @@
 
 # Assembly Quality Assessment
 
+The assembling software used here, Canu and Spades, 
+
 # Synteny 
 
 # Differential Expression
