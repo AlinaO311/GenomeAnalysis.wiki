@@ -1,11 +1,3 @@
-##  Data
-
-Genomic data comes from Illumina Paired End, PacBio , Nanopore sequencing.
-
-Transcriptome (RNA-seq)data comes from Illumina Paired End.
-
-
-
 ## Workflow
 * What type of analyses will be performed to answer these questions? And in which order? 
 
