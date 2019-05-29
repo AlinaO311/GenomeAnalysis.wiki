@@ -1,6 +1,6 @@
-## Workflow
+## Analysis Workflow
 
-<img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/preprocessing/Final_workflow%20-%20Page-1.png" width="600" height="600">
+<img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/preprocessing/Final_workflow-Page-1.png" width="600" height="600">
 
 * What type of analyses will be performed to answer these questions? And in which order? 
 
@@ -37,12 +37,12 @@ Tools used here:
 | Analysis  | Software  | Time  | Cores|
 |---|---|---|---|
 | RNAseq Quality Check  |  FastQC | 10 minutes | 1 |
-| Trimming  | Trimmomatic  | 2 hours  | 2 | 
-| Contig & Scaffold Assembly  |  Spades | 2 hours | 2  |
-| Contig Assembly  |  Canu | 2 hours | 3 hours |
-| Assembly quality check  | Quast  | 5 minutes | 2 |
+| Trimming raw reads | Trimmomatic  | 2 hours  | 2 | 
+| Contig & Scaffold Assembly |  Spades | 2 hours | 2  |
+| Contig Assembly  |  Canu | 3 hours | 2 |
+| Genome Assembly quality check  | Quast  | 5 minutes | 2 |
 | Read-assembly alignment   | BWA  | 1 hour | 1 |
-| Alignment Correction  | Pilon  | 1 hour | 2 |
+| Assembly Correction  | Pilon  | 1 hour | 2 |
 | Annotation of corrected assembly  | Prokka  | 5 min | 1 |  
 | Orthlogy between assembly and close relative   | BLAST  | Variable | 2 |  
 | Synteny   | ACT/Artemis  | Variable | NA |
