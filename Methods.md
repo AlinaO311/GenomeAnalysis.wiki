@@ -204,7 +204,9 @@ The assembly fasta generated from Pilon was then annotated using Prokka.
 
 ### 5. Synteny comparison
 
-#### 5.1 Blast Assembly against close Relative
+#### 5.1 Blast 
+
+In order to perform synteny comparison of our assembled genome against a against close relative, the closest relative was selected based on the phylogeny done by the Zhang et. al and the fna(fasta) file was collected from NCBI. The resulting file could then been visualized in Artemis/ACT.
 
     $ blastn -query pilon2.fasta -subject ~/analysis/genome/assembly/preproccessing/Pilon/pilon.fasta -outfmt 6 > ~/analysis/genome/assembly/alignment/blast_ouput.out
 
