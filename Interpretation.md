@@ -209,11 +209,11 @@ The plotMA function highlights differentially expressed genes (as determined by 
 
 ###### Heatmap of Top 60-100 Expressed Genes
 
-<img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/expression_analysis/top_60-100_genes.png"  width="400" height="400">
+<img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/expression_analysis/top_60-100_genes.png"  width="600" height="600">
 
 ###### Heatmap of Top(and least) Expressed Genes
 
-<img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/expression_analysis/top_genes_heatmap.png"  width="400" height="400">
+<img src="https://github.com/AlinaO311/GenomeAnalysis/blob/master/analysis/expression_analysis/top_genes_heatmap.png"  width="1200" height="1200">
 
 Further analysis of the top expressed genes could reveal more overlap antibiotic resistant genes as well as the manY_2 phosphotransferase subunit gene. The top expressed genes for the heatmaps did not match those genes that were identified by researchers to be significant for growth and survival of _E.faecium_ in Serum. It is likely that somewhere along the mapping or differential analysis, something was not quite right as the genes purD,purH,pyrF,pyrK_2 are present in the samples but were not identified as the top expressed genes. Perhaps there is more filtering that should be done or a different technique the researchers used to identify the significant proteins.
 
