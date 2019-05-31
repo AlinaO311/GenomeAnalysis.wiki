@@ -136,7 +136,7 @@ Assembly quality was assessed through [![Quast](http://quast.bioinf.spbau.ru/man
 
 ### 3. Alignment: Assembly correction and RNA-seq Alignment
 
-#### 3.1 Assembly to read mapping with BWA
+#### 3.1a Assembly to read mapping with BWA
 
 Choice of aligning tool was made largely based on the tools most similarly used in the original paper. 
 
@@ -155,6 +155,31 @@ Then Canu contigs were mapped back to the raw Illumina reads with BWA.
 * `samtools sort`: Sort alignments by leftmost coordinates.
 * `-O`: Write the final output as sam, bam, or cram. 
 * `-o`: write the final sorted output to FILE, rather than to standard output.
+
+#### 3.1b BCF tools and Samtools for Variant calling and Assembly quality
+
+To calculate general assembly and alignement statistics, BCFtools was used for variant calling, coverage analysis and other quality measurements.
+
+###### For generating SNPs:
+
+    samtools faidx canu.contigs.fasta 
+    samtools sort canu_illumina_aln.bam canu_illumina_sorted.bam
+    samtools index canu_illumina_sorted.bam
+    samtools mpileup -I -u -f canu.contigs.fasta canu_illumina_aln_sorted.bam > variant.bcf
+
+###### For counting SNPs and INDELS:
+    SNPs:
+    awk '! /\#/' variants.bcf | awk '{if(length($4) == 1 && length($5) == 1) print}' | wc -l
+    Indels:
+    awk '! /\#/' variants.bcf | awk '{if(length($4) > 1 || length($5) > 1) print}' | wc -l`
+
+###### For filtering SNPs based on QUAL score:
+
+    bcftools filter -i "%QUAL>30" variant.bcf | awk '! /\#/' variant.bcf | awk '{if(length($4) == 1 && length($5) == 1) print}' | wc -l
+
+###### For calculating coverage depth of alignment BAM file and other statistics:
+
+    samtools depth canu_illumina_aln.bam > canu_illumina.coverage
 
 #### 3.2 Assembly correction with Pilon 
 
@@ -180,7 +205,6 @@ First, the corrected assembly fasta file from pilon was indexed.
 Second, the trimmed RNA-seq data were mapped to the Genome Assembly with BWA to generate a BAM file to be used for further analysis.
 
     bwa mem -M rna_bh_map trim_paired_ERR1797972_pass_1.fastq.gz trim_paired_ERR1797972_pass_2.fastq.gz | samtools sort -O BAM -o rna_bh_map72.bam
-
 
 ###### Parameters defined as follows:
 
@@ -237,3 +261,46 @@ ACT was was a tool called locally from the terminal. Files were loaded first by 
 
 #### 6.2 DESeq Differential Expression Analysis
 
+    library("DESeq2")
+    library("plyr")
+    library("pheatmap")
+    library("RColorBrewer")
+
+    directory <- "~/Downloads/HTseq"
+    sampleFiles<-c('rna_bh_72_counts.txt', 'rna_bh_73_counts.txt', 'rna_bh_74_counts.txt',  'rna_serum_69_counts.txt', 'rna_serum_70_counts.txt', 'rna_serum_71_counts.txt') 
+    sampleCondition<- c('BH', 'BH', 'BH', 'Serum', 'Serum', 'Serum')
+
+    sampleTable <- data.frame(sampleName = sampleFiles,
+                          fileName = sampleFiles,
+                          condition = sampleCondition)
+
+
+    dds <- DESeqDataSetFromHTSeqCount(sampleTable = sampleTable,
+                                       directory = directory,
+                                       design= ~ condition)
+
+    # Differential Expression analysis
+    dds <- DESeq(dds)
+
+    # Pre-filter
+    keep <- rowSums(counts(dds)) >= 10
+    dds <- dds[keep,]
+
+    # Setting condition level to the control
+    dds$condition <- relevel(dds$condition, ref = "BH")
+    res <- results(dds)
+
+    # Collecting genes withadjusted p value cutoff alpha set to .05:
+    res01 <- results(dds, alpha=0.05)
+    res <- results(dds, name=resultsNames(dds)[2])
+
+    # Log fold change shrinkage for visualization and ranking
+    resLFC <- lfcShrink(dds, coef="condition_Serum_vs_BH", type="apeglm")
+    resOrdered <- res[order(res$pvalue),]
+
+    # Top 200 genes, attempting to sort out hypotheticals
+    n = 200
+    topResults <- rbind( resOrdered[ abs(resOrdered[,'log2FoldChange']) > 2, ][1:n,])
+    topResults[c(60:100), c('baseMean','log2FoldChange','padj')]
+
+This is a snippet of the R script used to generate the differential analysis results, for the full code please refer to the Rmd under the Code section of my Genome Analysis Repository.
