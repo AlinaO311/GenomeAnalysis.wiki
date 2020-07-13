@@ -18,7 +18,7 @@ Some changes I would have made:
 
 * Bowtie or STAR for RNA-seq mapping to genome assembly
 
-After finishing alignment, further digging showed that BWA-mem may not be the most accurate mapping tool [![(Alignment tool comparison)](https://www.ecseq.com/support/ngs/best-RNA-seq-aligner-comparison-of-mapping-tools)]() but, time did not allow to remapping therefore the results were likely influenced by this outcome.
+After finishing alignment, further digging showed that BWA-mem may not be the most accurate mapping tool ([Alignment tool comparison](https://www.ecseq.com/support/ngs/best-RNA-seq-aligner-comparison-of-mapping-tools)) but, time did not allow to remapping therefore the results were likely influenced by this outcome.
 
 * Synteny comparison with bcf file
 
